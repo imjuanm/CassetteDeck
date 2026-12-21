@@ -6,8 +6,10 @@ plugins {
 
 android {
     namespace = "com.cassettedeck.app"
-    compileSdk = 37
-
+    compileSdk = 37 {
+            minorApiLevel = 1
+        }
+    
     defaultConfig {
         applicationId = "com.cassettedeck.app"
         minSdk = 26
