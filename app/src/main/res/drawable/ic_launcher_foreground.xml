@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Cassette shell -->
+    <path
+        android:fillColor="#F4E3C9"
+        android:pathData="M24,34 L84,34 C86.2,34 88,35.8 88,38 L88,70 C88,72.2 86.2,74 84,74 L24,74 C21.8,74 20,72.2 20,70 L20,38 C20,35.8 21.8,34 24,34 Z" />
+    <!-- Label stripe -->
+    <path
+        android:fillColor="#D96B27"
+        android:pathData="M25,40 L83,40 L83,49 L25,49 Z" />
+    <!-- Tape window -->
+    <path
+        android:fillColor="#2B1D14"
+        android:pathData="M34,53 L74,53 C75.7,53 77,54.3 77,56 L77,63 C77,64.7 75.7,66 74,66 L34,66 C32.3,66 31,64.7 31,63 L31,56 C31,54.3 32.3,53 34,53 Z" />
+    <!-- Left reel -->
+    <path
+        android:fillColor="#F4E3C9"
+        android:pathData="M42,59.5 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+    <!-- Right reel -->
+    <path
+        android:fillColor="#F4E3C9"
+        android:pathData="M66,59.5 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+</vector>
